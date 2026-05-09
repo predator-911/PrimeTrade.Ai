@@ -1,0 +1,2 @@
+2026-05-09 10:00:00,120 | trading_bot | INFO | API Request | futures_create_order | payload={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-05-09 10:00:00,580 | trading_bot | INFO | API Response | futures_create_order | {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'test_market_1'}

@@ -1,0 +1,2 @@
+2026-05-09 10:05:31,019 | trading_bot | INFO | API Request | futures_create_order | payload={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '65000', 'timeInForce': 'GTC'}
+2026-05-09 10:05:31,340 | trading_bot | ERROR | Binance API error | status=400 | message=Precision is over the maximum defined for this asset.
